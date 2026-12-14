@@ -1,0 +1,19 @@
+Title: Войти через Saltix · Saltix
+URL: https://saltix.io/ru/connect/
+Captured: 2026-12-14T20:32:06.198Z
+Snapshot: rendered text from the user-provided browser session
+
+--- Rendered text ---
+saltix();
+
+Войти через Saltix
+
+Сайт предлагает войти через Saltix. Saltix Connect покажет, какой это сайт, что он о себе говорит и что получит — адрес вашего кошелька, по которому сможет следить за вашими действиями в блокчейне, — прежде чем что-то передать.
+
+В этой ссылке нет запроса Saltix Connect. Вернитесь на сайт и нажмите его кнопку ещё раз.
+
+На этом телефоне нет Saltix? Скачайте Saltix для Android
+
+Эта страница не получает запрос: он остаётся в вашем браузере, после # в адресе.
+
+English

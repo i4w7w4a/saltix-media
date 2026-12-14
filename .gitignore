@@ -1,0 +1,7 @@
+# Local-only note about an unrelated user-supplied document.
+sources/attached/
+
+# Editor and operating-system artifacts.
+.DS_Store
+*.swp
+*~
