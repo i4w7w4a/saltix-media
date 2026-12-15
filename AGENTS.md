@@ -6,7 +6,7 @@
 
 0. Прочитать context/knowledge-base.md, чтобы понимать полный охват локальных источников и их пределы.
 
-1. Прочитать README.md, затем context/brand-brief.md, context/facts-register.md и context/open-questions.md.
+1. Прочитать README.md, затем context/brand-brief.md, context/facts-register.md, context/decisions.md и context/open-questions.md.
 2. Открыть тематическую заметку из research/ и релевантный источник из sources/whitepaper/ при техническом материале.
 3. Если утверждение зависит от текущей версии, цены, сборки, статуса сети, функции или документации, перепроверить его на официальном источнике в момент работы и зафиксировать дату.
 4. Создать материал в правильной папке drafts; не публиковать, не отправлять и не устанавливать ничего без прямого запроса пользователя.
